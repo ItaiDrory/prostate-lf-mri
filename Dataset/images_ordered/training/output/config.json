@@ -1,0 +1,26 @@
+{
+  "data_dir": "Dataset/images_ordered/training",
+  "image_size": 128,
+  "channels": 1,
+  "use_cosine_lr": false,
+  "lr_min_factor": 0.25,
+  "batch_size": 32,
+  "epochs": 25,
+  "lr": 0.0002,
+  "grad_accum": 1,
+  "num_workers": 0,
+  "sample_every": 5,
+  "save_every": 10,
+  "out_dir": "Dataset/images_ordered/training/output",
+  "base_channels": 64,
+  "channel_mults": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "num_res_blocks": 2,
+  "dropout": 0.0,
+  "sample_grid_size": 4,
+  "max_train_batches": null
+}
